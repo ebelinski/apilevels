@@ -42,7 +42,7 @@ This is an overview of all Android versions and their corresponding identifiers 
       Cinnamon Bun
       <sup><a href="#fn:2" class="footnote">2</a></sup>
     </td>
-    <td rowspan="3">{% include progress-cell.html percentage=4.0 %}</td>
+    <td rowspan="3">{% include progress-cell.html percentage=11.0 %}</td>
     <td rowspan="3">2026</td>
   </tr>
   <tr>
@@ -69,7 +69,7 @@ This is an overview of all Android versions and their corresponding identifiers 
       Baklava
       <sup><a href="#fn:2" class="footnote">2</a></sup>
     </td>
-    <td rowspan="3">{% include progress-cell.html percentage=41.6 %}</td>
+    <td rowspan="3">{% include progress-cell.html percentage=42.8 %}</td>
     <td rowspan="3">2025</td>
   </tr>
   <tr>
@@ -93,7 +93,7 @@ This is an overview of all Android versions and their corresponding identifiers 
       Vanilla Ice Cream
       <sup><a href="#fn:2" class="footnote">2</a></sup>
     </td>
-    <td rowspan="2">{% include progress-cell.html percentage=57.9 %}</td>
+    <td rowspan="2">{% include progress-cell.html percentage=58.9 %}</td>
     <td rowspan="2">2024</td>
   </tr>
   <tr class="table-notes">
@@ -113,7 +113,7 @@ This is an overview of all Android versions and their corresponding identifiers 
       Upside Down Cake
       <sup><a href="#fn:2" class="footnote">2</a></sup>
     </td>
-    <td rowspan="1">{% include progress-cell.html percentage=69.4 %}</td>
+    <td rowspan="1">{% include progress-cell.html percentage=70.0 %}</td>
     <td rowspan="1">2023</td>
   </tr>
   <tr>
@@ -126,7 +126,7 @@ This is an overview of all Android versions and their corresponding identifiers 
       Tiramisu
       <sup><a href="#fn:2" class="footnote">2</a></sup>
     </td>
-    <td rowspan="1">{% include progress-cell.html percentage=80.3 %}</td>
+    <td rowspan="1">{% include progress-cell.html percentage=80.5 %}</td>
     <td rowspan="2">2022</td>
   </tr>
   <tr>
@@ -142,7 +142,7 @@ This is an overview of all Android versions and their corresponding identifiers 
       Snow Cone
       <sup><a href="#fn:2" class="footnote">2</a></sup>
     </td>
-    <td rowspan="2">{% include progress-cell.html percentage=87.4 %}</td>
+    <td rowspan="2">{% include progress-cell.html percentage=87.5 %}</td>
   </tr>
   <tr>
     <td>Level 31 <span class="subversion">Android 12</span></td>
@@ -159,7 +159,7 @@ This is an overview of all Android versions and their corresponding identifiers 
       Red Velvet Cake
       <sup><a href="#fn:2" class="footnote">2</a></sup>
     </td>
-    <td rowspan="1">{% include progress-cell.html percentage=93.5 %}</td>
+    <td rowspan="1">{% include progress-cell.html percentage=93.3 %}</td>
     <td>2020</td>
   </tr>
   <tr>
@@ -172,7 +172,7 @@ This is an overview of all Android versions and their corresponding identifiers 
       Quince Tart
       <sup id="fnref:2"><a href="#fn:2" class="footnote">2</a></sup>
     </td>
-    <td rowspan="1">{% include progress-cell.html percentage=96.6 %}</td>
+    <td rowspan="1">{% include progress-cell.html percentage=96.4 %}</td>
     <td>2019</td>
   </tr>
   <tr>
@@ -182,7 +182,7 @@ This is an overview of all Android versions and their corresponding identifiers 
     <td>Level 28</td>
     <td><code>P</code></td>
     <td>Pie</td>
-    <td rowspan="1">{% include progress-cell.html percentage=98.2 %}</td>
+    <td rowspan="1">{% include progress-cell.html percentage=97.9 %}</td>
     <td>2018</td>
   </tr>
   <tr>
@@ -192,13 +192,13 @@ This is an overview of all Android versions and their corresponding identifiers 
     <td>Level 27 <span class="subversion">Android 8.1</span></td>
     <td><code>O_MR1</code></td>
     <td rowspan="2">Oreo</td>
-    <td rowspan="1">{% include progress-cell.html percentage=99.0 %}</td>
+    <td rowspan="1">{% include progress-cell.html percentage=98.7 %}</td>
     <td rowspan="2">2017</td>
   </tr>
   <tr>
     <td>Level 26 <span class="subversion">Android 8.0</span></td>
     <td><code>O</code></td>
-    <td rowspan="1">{% include progress-cell.html percentage=99.2 %}</td>
+    <td rowspan="1">{% include progress-cell.html percentage=98.9 %}</td>
   </tr>
   <tr>
     <td rowspan="3">
@@ -207,13 +207,13 @@ This is an overview of all Android versions and their corresponding identifiers 
     <td>Level 25 <span class="subversion">Android 7.1</span></td>
     <td><code>N_MR1</code></td>
     <td rowspan="2">Nougat</td>
-    <td rowspan="1">{% include progress-cell.html percentage=99.4 %}</td>
+    <td rowspan="1">{% include progress-cell.html percentage=99.1 %}</td>
     <td rowspan="3">2016</td>
   </tr>
   <tr>
     <td>Level 24 <span class="subversion">Android 7.0</span></td>
     <td><code>N</code></td>
-    <td rowspan="2">{% include progress-cell.html percentage=99.5 %}</td>
+    <td rowspan="2">{% include progress-cell.html percentage=99.2 %}</td>
   </tr>
   <tr class="table-notes"><td colspan="3">
       <ul>
@@ -229,7 +229,7 @@ This is an overview of all Android versions and their corresponding identifiers 
     <td>Level 23</td>
     <td><code>M</code></td>
     <td>Marshmallow</td>
-    <td rowspan="2">{% include progress-cell.html percentage=99.7 %}</td>
+    <td rowspan="2">{% include progress-cell.html percentage=99.4 %}</td>
     <td rowspan="3">2015</td>
   </tr>
   <tr class="table-notes"><td colspan="3">
@@ -247,12 +247,12 @@ This is an overview of all Android versions and their corresponding identifiers 
     <td>Level 22 <span class="subversion">Android 5.1</span></td>
     <td><code>LOLLIPOP_MR1</code></td>
     <td rowspan="2">Lollipop</td>
-    <td rowspan="1">{% include progress-cell.html percentage=99.8 %}</td>
+    <td rowspan="1">{% include progress-cell.html percentage=99.5 %}</td>
   </tr>
   <tr>
     <td>Level 21 <span class="subversion">Android 5.0</span></td>
     <td><code>LOLLIPOP</code></td>
-    <td rowspan="2">{% include progress-cell.html percentage=99.8 %}</td>
+    <td rowspan="2">{% include progress-cell.html percentage=99.5 %}</td>
     <td rowspan="3">2014</td>
   </tr>
   <tr class="table-notes"><td colspan="3">
@@ -270,7 +270,7 @@ This is an overview of all Android versions and their corresponding identifiers 
     </td>
     <td><code>KITKAT_WATCH</code></td>
     <td rowspan="2">KitKat</td>
-    <td rowspan="3">{% include progress-cell.html percentage=99.9 %}</td>
+    <td rowspan="3">{% include progress-cell.html percentage=99.7 %}</td>
   </tr>
   <tr>
     <td>
@@ -290,18 +290,18 @@ This is an overview of all Android versions and their corresponding identifiers 
     <td>Level 18 <span class="subversion">Android 4.3</span></td>
     <td><code>JELLY_BEAN_MR2</code></td>
     <td rowspan="3">Jelly Bean</td>
-    <td rowspan="1">{% include progress-cell.html percentage=99.9 %}</td>
+    <td rowspan="1">{% include progress-cell.html percentage=99.7 %}</td>
   </tr>
   <tr>
     <td>Level 17 <span class="subversion">Android 4.2</span></td>
     <td><code>JELLY_BEAN_MR1</code></td>
-    <td rowspan="1">{% include progress-cell.html percentage=99.9 %}</td>
+    <td rowspan="1">{% include progress-cell.html percentage=99.7 %}</td>
     <td rowspan="3">2012</td>
   </tr>
   <tr>
     <td>Level 16 <span class="subversion">Android 4.1</span></td>
     <td><code>JELLY_BEAN</code></td>
-    <td rowspan="2">{% include progress-cell.html percentage=99.9 %}</td>
+    <td rowspan="2">{% include progress-cell.html percentage=99.7 %}</td>
   </tr>
   <tr class="table-notes"><td colspan="3">
     <ul>
@@ -312,7 +312,7 @@ This is an overview of all Android versions and their corresponding identifiers 
     <td>Level 15 <span class="subversion">Android 4.0.3 – 4.0.4</span></td>
     <td><code>ICE_CREAM_SANDWICH_MR1</code></td>
     <td rowspan="2">Ice Cream Sandwich</td>
-    <td rowspan="3">{% include progress-cell.html percentage=99.9 %}</td>
+    <td rowspan="3">{% include progress-cell.html percentage=99.7 %}</td>
     <td rowspan="7">2011</td>
   </tr>
   <tr>
@@ -451,7 +451,7 @@ This is an overview of all Android versions and their corresponding identifiers 
 <div class="footnotes">
   <ol>
     <li id="fn:1">
-      <p>Cumulative usage distribution figures were last updated on November 03, 2026 using <b>October 2026</b> data from <a href="https://gs.statcounter.com/android-version-market-share/mobile-tablet/worldwide">Statcounter GlobalStats</a> and <a href="https://github.com/ebelinski/apilevels/blob/main/usage_reporter.py">this script</a>. These figures may have changed significantly since the last update. You may update the figures yourself with a <a href="https://github.com/ebelinski/apilevels">pull request</a>. <a href="#fnref:1" class="reversefootnote">↩</a></p>
+      <p>Cumulative usage distribution figures were last updated on December 04, 2026 using <b>November 2026</b> data from <a href="https://gs.statcounter.com/android-version-market-share/mobile-tablet/worldwide">Statcounter GlobalStats</a> and <a href="https://github.com/ebelinski/apilevels/blob/main/usage_reporter.py">this script</a>. These figures may have changed significantly since the last update. You may update the figures yourself with a <a href="https://github.com/ebelinski/apilevels">pull request</a>. <a href="#fnref:1" class="reversefootnote">↩</a></p>
     </li>
     <li id="fn:2">
       <p>The codenames for Android 10 and above in the table are the internal codenames. Beginning with Android 10, Google dropped the usage of codenames publicly. <a href="#fnref:2" class="reversefootnote">↩</a></p>
